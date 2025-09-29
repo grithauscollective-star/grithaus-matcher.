@@ -1,0 +1,82 @@
+[
+  {
+    "id": "v1",
+    "name": "Dubai QuickPrint",
+    "city": "Dubai",
+    "email": "hello@quickprint.example",
+    "categories": [
+      "Print & Design"
+    ],
+    "bio": "Same-day A4/A5 flyers, matte or gloss, in-house design tweaks.",
+    "price_min": 800,
+    "price_max": 2500,
+    "rating": 4.8
+  },
+  {
+    "id": "v2",
+    "name": "Creative Lab Studio",
+    "city": "Dubai",
+    "email": "hi@creativelab.example",
+    "categories": [
+      "Corporate Film / Video",
+      "Social Media Campaign"
+    ],
+    "bio": "Agile video team for interviews, B-roll, reels. Edit within 72h.",
+    "price_min": 9000,
+    "price_max": 30000,
+    "rating": 4.7
+  },
+  {
+    "id": "v3",
+    "name": "Pixel & Paper",
+    "city": "Abu Dhabi",
+    "email": "contact@pixelpaper.example",
+    "categories": [
+      "Print & Design",
+      "Brand Strategy & Identity"
+    ],
+    "bio": "Brand identity + print production oversight. Arabic/English layout.",
+    "price_min": 6000,
+    "price_max": 28000,
+    "rating": 4.6
+  },
+  {
+    "id": "v4",
+    "name": "Performance Ninjas",
+    "city": "Dubai",
+    "email": "start@ninjas.example",
+    "categories": [
+      "Paid Media / Performance"
+    ],
+    "bio": "Meta/Google certified. Clear KPIs, weekly dashboards.",
+    "price_min": 5000,
+    "price_max": 50000,
+    "rating": 4.5
+  },
+  {
+    "id": "v5",
+    "name": "PressPulse PR",
+    "city": "Dubai",
+    "email": "press@presspulse.example",
+    "categories": [
+      "PR"
+    ],
+    "bio": "PR strategy and outreach across GCC. Arabic press office available.",
+    "price_min": 8000,
+    "price_max": 35000,
+    "rating": 4.6
+  },
+  {
+    "id": "v6",
+    "name": "Social Stack",
+    "city": "Dubai",
+    "email": "hello@socialstack.example",
+    "categories": [
+      "Social Media Campaign"
+    ],
+    "bio": "End-to-end: content, creators, media buying. Monthly retainers.",
+    "price_min": 7000,
+    "price_max": 25000,
+    "rating": 4.4
+  }
+]
